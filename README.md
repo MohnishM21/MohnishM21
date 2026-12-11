@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://mohnish-murugan.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-mohnish--murugan.vercel.app-3ddbc4?style=flat-square&labelColor=0a1628"></a>
   <a href="https://www.linkedin.com/in/mohnish-murugan-04887a248/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mohnish%20Murugan-3ddbc4?style=flat-square&labelColor=0a1628&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:mp.mohnish@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-mp.mohnish%40gmail.com-3ddbc4?style=flat-square&labelColor=0a1628&logo=gmail&logoColor=white"></a>
 </p>
 
 I study aerospace engineering at IIT Madras and work on robots and things that fly: control, state estimation and reinforcement learning.
