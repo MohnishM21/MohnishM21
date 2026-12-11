@@ -1,0 +1,87 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Mohnish Murugan · Robotics & Aerospace · IIT Madras ’27" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://mohnish-murugan.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-mohnish--murugan.vercel.app-3ddbc4?style=flat-square&labelColor=0a1628"></a>
+  <a href="https://www.linkedin.com/in/mohnish-murugan-04887a248/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mohnish%20Murugan-3ddbc4?style=flat-square&labelColor=0a1628&logo=linkedin&logoColor=white"></a>
+</p>
+
+I study aerospace engineering at IIT Madras and work on robots and things that fly: control, state estimation and reinforcement learning.
+
+Most of my projects follow the same pattern. I write the method from scratch, run it against the standard alternatives under identical conditions, and report what actually happened, including where my approach loses.
+
+## Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/quadrotor-control-benchmark">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/quadrotor-control-benchmark/raw/main/results/figures/long_step_dark.gif">
+          <img src="https://github.com/MohnishM21/quadrotor-control-benchmark/raw/main/results/figures/long_step_light.gif" alt="Quadrotor 3 m step: LQR crashes, PID, geometric and MPC arrive" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/quadrotor-control-benchmark">Quadrotor control benchmark</a></h3>
+      PID, LQR, geometric and MPC controllers written from scratch and flown through 11 identical scenarios. On a 3&nbsp;m step, LQR tilts past 150° and crashes; MPC with the same model and a 60° tilt limit gets there.
+      <br><br><code>Python</code> <code>NumPy</code> <code>control</code> <code>MPC</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/quadrotor-rl-vs-classical">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/quadrotor-rl-vs-classical/raw/main/results/figures/flip_recovery_dark.gif">
+          <img src="https://github.com/MohnishM21/quadrotor-rl-vs-classical/raw/main/results/figures/flip_recovery_light.gif" alt="Recovery from 170 degrees of roll" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/quadrotor-rl-vs-classical">RL vs classical control</a></h3>
+      A PPO policy that commands rotor thrusts directly, trained on a GPU port of the benchmark. It recovers from 170° of roll in 0.2&nbsp;s, but its figure-8 error is 11.5&nbsp;cm against 0.03&nbsp;cm for the geometric controller.
+      <br><br><code>PyTorch</code> <code>PPO</code> <code>domain randomization</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/slam-from-scratch">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/slam-from-scratch/raw/main/results/figures/mit_iterations_dark.gif">
+          <img src="https://github.com/MohnishM21/slam-from-scratch/raw/main/results/figures/mit_iterations_light.gif" alt="Gauss-Newton on the MIT Killian Court pose graph" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/slam-from-scratch">SLAM from scratch</a></h3>
+      EKF-SLAM and sparse graph SLAM in NumPy/SciPy with no SLAM library, run on five real robots and three pose-graph benchmarks. With chordal initialization, MIT Killian Court converges to a 19× lower cost in 6 iterations.
+      <br><br><code>NumPy</code> <code>SciPy</code> <code>EKF</code> <code>pose graphs</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/uas-adversarial-patch">
+        <img src="https://github.com/MohnishM21/uas-adversarial-patch/raw/main/figures/patch_evolution.png" alt="The adversarial patch from epoch 1 to epoch 30" width="100%">
+      </a>
+      <h3><a href="https://github.com/MohnishM21/uas-adversarial-patch">Adversarial patch vs drone detection</a></h3>
+      One printed patch, optimized with Expectation over Transformation, covering about 9% of an object cuts YOLOv8s mAP@0.5 from 0.62 to 0.13. A same-size noise patch only reaches 0.38, so the pattern is doing the damage.
+      <br><br><code>YOLOv8</code> <code>PyTorch</code> <code>EOT</code>
+    </td>
+  </tr>
+</table>
+
+### More projects
+
+| Project | What it is |
+|---|---|
+| [ros2-planar-arm-control](https://github.com/MohnishM21/ros2-planar-arm-control) | ROS 2 Jazzy controller for a 3-DoF arm: quintic trajectories, position/velocity/effort modes, a pick-and-place action and a PyQt telemetry GUI |
+| [asteroid-landing-guidance-smc](https://github.com/MohnishM21/asteroid-landing-guidance-smc) | MATLAB sliding-mode guidance for soft landing on asteroids, extended with thrust limits into a fuel-aware law |
+| [hippoir](https://github.com/MohnishM21/hippoir) | A retrieval benchmark for finding personal stories by meaning, built from Hippocorpus, with six baselines and a pre-registered protocol |
+| [RL-Missile-Guidance](https://github.com/MohnishM21/RL-Missile-Guidance) | PPO agent in a custom 2D pursuit-evasion environment with nonlinear flight dynamics |
+
+## Toolbox
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4">
+  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4">
+  <img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4">
+  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4">
+  <img alt="Unity" src="https://img.shields.io/badge/Unity-0a1628?style=flat-square&logo=unity&logoColor=3ddbc4">
+  <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-0a1628?style=flat-square&logo=openaigym&logoColor=3ddbc4">
+</p>
+
+<sub>More about me, including research, trips and photography: <a href="https://mohnish-murugan.vercel.app">mohnish-murugan.vercel.app</a></sub>
