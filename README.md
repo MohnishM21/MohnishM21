@@ -61,7 +61,20 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
   </tr>
 </table>
 
-### More projects
+## Current research
+
+### Seeing the waves before they hit: ship-motion forecasting for drone landing
+
+A drone landing on a ship needs a calm window in the deck's heave, roll and pitch. I'm working on predicting that motion 0.5–3&nbsp;s ahead by combining the ship's IMU history with the sea surface around it, reconstructed from a ship-mounted stereo camera pair using [WASS](https://github.com/fbergama/wass).
+
+- **Ran the full stereo pipeline** and showed why the real-time variant (WASSfast) can't be used here: it assumes a fixed camera-to-sea geometry, which a moving hull breaks.
+- **The reconstructed waves obey wave physics.** 85.7% of the spectral energy lies on the deep-water dispersion relation. With no fitting, linear theory predicts the measured lags between probe points to a median of 0.29&nbsp;s.
+- **Found and fixed a silent bug.** One missing sample made the lag analysis return the −2.00&nbsp;s window edge without warning. The fixed version recovers a known 0.60&nbsp;s shift (correlation 0.955) with 10% of the data missing.
+- **Built WASS Studio**, a single page with the results so far, a task runner with a live terminal for every model, and a teammate's 3D wave viewer.
+
+<sub>Code is private while the work is in progress.</sub>
+
+## More projects
 
 | Project | What it is |
 |---|---|
@@ -69,6 +82,7 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
 | [asteroid-landing-guidance-smc](https://github.com/MohnishM21/asteroid-landing-guidance-smc) | MATLAB sliding-mode guidance for soft landing on asteroids, extended with thrust limits into a fuel-aware law |
 | [hippoir](https://github.com/MohnishM21/hippoir) | A retrieval benchmark for finding personal stories by meaning, built from Hippocorpus, with six baselines and a pre-registered protocol |
 | [RL-Missile-Guidance](https://github.com/MohnishM21/RL-Missile-Guidance) | PPO agent in a custom 2D pursuit-evasion environment with nonlinear flight dynamics |
+| [Mohnish in Orbit](https://mohnish-murugan.vercel.app) | My portfolio as a 3D orbit you fly through by drone or jet, where each stop holds my work, research, trips or photography |
 
 ## Toolbox
 
