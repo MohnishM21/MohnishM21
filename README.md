@@ -79,6 +79,7 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
 | Project | What it is |
 |---|---|
 | [ros2-planar-arm-control](https://github.com/MohnishM21/ros2-planar-arm-control) | ROS 2 Jazzy controller for a 3-DoF arm: quintic trajectories, position/velocity/effort modes, a pick-and-place action and a PyQt telemetry GUI |
+| [sookshma-gnc-ros2](https://github.com/MohnishM21/sookshma-gnc-ros2) | Team project: a ROS 2 GNC stack for a 1 m model boat, with an EKF fusing IMU and UWB with the vessel model, integral LOS guidance and a PD rudder autopilot |
 | [asteroid-landing-guidance-smc](https://github.com/MohnishM21/asteroid-landing-guidance-smc) | MATLAB sliding-mode guidance for soft landing on asteroids, extended with thrust limits into a fuel-aware law |
 | [hippoir](https://github.com/MohnishM21/hippoir) | A retrieval benchmark for finding personal stories by meaning, built from Hippocorpus, with six baselines and a pre-registered protocol |
 | [RL-Missile-Guidance](https://github.com/MohnishM21/RL-Missile-Guidance) | PPO agent in a custom 2D pursuit-evasion environment with nonlinear flight dynamics |
