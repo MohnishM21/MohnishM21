@@ -63,6 +63,27 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
       <br><br><code>YOLOv8</code> <code>PyTorch</code> <code>EOT</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/motion-planning-cpp">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_dark.gif">
+          <img src="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_light.gif" alt="A quadrotor flies a minimum-snap trajectory through a warehouse" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/motion-planning-cpp">Motion planning in C++</a></h3>
+      A*, JPS, Theta* and RRT* written from scratch, exact on all 980,110 Moving AI benchmark queries. Search wins in 2D and sampling wins in 3D; a minimum-snap path through a warehouse is flown under a 3&nbsp;m/s limit with 3.4&nbsp;cm RMS tracking error.
+      <br><br><code>C++17</code> <code>A*</code> <code>RRT*</code> <code>minimum snap</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/drone-detection-tracking">
+        <img src="https://github.com/MohnishM21/drone-detection-tracking/raw/main/results/figures/tracking.gif" alt="Tracked drones, a bird and a helicopter in visible and infrared clips" width="100%">
+      </a>
+      <h3><a href="https://github.com/MohnishM21/drone-detection-tracking">Drone detection and tracking</a></h3>
+      Faster R-CNN and a tracker written from scratch, on 650 real visible and infrared clips. A random split scores 0.94 mAP50 but held-out sessions only 0.57; tracking cuts false drone alarms from 15 clips to 4.
+      <br><br><code>PyTorch</code> <code>Faster R-CNN</code> <code>tracking</code>
+    </td>
+  </tr>
 </table>
 
 ## Current research
@@ -92,7 +113,7 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
 ## Toolbox
 
 <table>
-  <tr><td><b>Languages</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4"> <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4"></td></tr>
+  <tr><td><b>Languages</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4"> <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=3ddbc4"></td></tr>
   <tr><td><b>ML and RL</b></td><td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Stable-Baselines3" src="https://img.shields.io/badge/Stable--Baselines3-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-0a1628?style=flat-square&logo=openaigym&logoColor=3ddbc4"> <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-0a1628?style=flat-square&logo=ultralytics&logoColor=3ddbc4"></td></tr>
   <tr><td><b>Robotics and estimation</b></td><td><img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4"></td></tr>
   <tr><td><b>Tools</b></td><td><img alt="Linux" src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=3ddbc4"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0a1628?style=flat-square&logo=docker&logoColor=3ddbc4"> <img alt="Git" src="https://img.shields.io/badge/Git-0a1628?style=flat-square&logo=git&logoColor=3ddbc4"> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0a1628?style=flat-square&logo=latex&logoColor=3ddbc4"></td></tr>
