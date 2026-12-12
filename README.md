@@ -20,6 +20,27 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/motion-planning-cpp">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_dark.gif">
+          <img src="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_light.gif" alt="A quadrotor flies a minimum-snap trajectory through a warehouse" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/motion-planning-cpp">Motion planning in C++</a></h3>
+      A*, JPS, Theta* and RRT* written from scratch, exact on all 980,110 Moving AI benchmark queries. Search wins in 2D and sampling wins in 3D; a minimum-snap path through a warehouse is flown under a 3&nbsp;m/s limit with 3.4&nbsp;cm RMS tracking error.
+      <br><br><code>C++17</code> <code>A*</code> <code>RRT*</code> <code>minimum snap</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MohnishM21/drone-detection-tracking">
+        <img src="https://github.com/MohnishM21/drone-detection-tracking/raw/main/results/figures/tracking.gif" alt="Tracked drones, a bird and a helicopter in visible and infrared clips" width="100%">
+      </a>
+      <h3><a href="https://github.com/MohnishM21/drone-detection-tracking">Drone detection and tracking</a></h3>
+      Faster R-CNN and a tracker written from scratch, on 650 real visible and infrared clips. A random split scores 0.94 mAP50 but held-out sessions only 0.57; tracking cuts false drone alarms from 15 clips to 4. Written up as a <a href="https://github.com/MohnishM21/drone-detection-tracking/blob/main/paper/paper.pdf">six-page paper</a>.
+      <br><br><code>PyTorch</code> <code>Faster R-CNN</code> <code>tracking</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/MohnishM21/quadrotor-control-benchmark">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/quadrotor-control-benchmark/raw/main/results/figures/long_step_dark.gif">
@@ -63,27 +84,6 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
       <br><br><code>YOLOv8</code> <code>PyTorch</code> <code>EOT</code>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MohnishM21/motion-planning-cpp">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_dark.gif">
-          <img src="https://github.com/MohnishM21/motion-planning-cpp/raw/main/results/figures/flight_light.gif" alt="A quadrotor flies a minimum-snap trajectory through a warehouse" width="100%">
-        </picture>
-      </a>
-      <h3><a href="https://github.com/MohnishM21/motion-planning-cpp">Motion planning in C++</a></h3>
-      A*, JPS, Theta* and RRT* written from scratch, exact on all 980,110 Moving AI benchmark queries. Search wins in 2D and sampling wins in 3D; a minimum-snap path through a warehouse is flown under a 3&nbsp;m/s limit with 3.4&nbsp;cm RMS tracking error.
-      <br><br><code>C++17</code> <code>A*</code> <code>RRT*</code> <code>minimum snap</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MohnishM21/drone-detection-tracking">
-        <img src="https://github.com/MohnishM21/drone-detection-tracking/raw/main/results/figures/tracking.gif" alt="Tracked drones, a bird and a helicopter in visible and infrared clips" width="100%">
-      </a>
-      <h3><a href="https://github.com/MohnishM21/drone-detection-tracking">Drone detection and tracking</a></h3>
-      Faster R-CNN and a tracker written from scratch, on 650 real visible and infrared clips. A random split scores 0.94 mAP50 but held-out sessions only 0.57; tracking cuts false drone alarms from 15 clips to 4.
-      <br><br><code>PyTorch</code> <code>Faster R-CNN</code> <code>tracking</code>
-    </td>
-  </tr>
 </table>
 
 ## Current research
@@ -119,14 +119,8 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
   <tr><td><b>Tools</b></td><td><img alt="Linux" src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=3ddbc4"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0a1628?style=flat-square&logo=docker&logoColor=3ddbc4"> <img alt="Git" src="https://img.shields.io/badge/Git-0a1628?style=flat-square&logo=git&logoColor=3ddbc4"> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0a1628?style=flat-square&logo=latex&logoColor=3ddbc4"></td></tr>
 </table>
 
-## GitHub stats
-
 <p align="center">
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MohnishM21&show_icons=true&hide_rank=true&card_width=320&bg_color=0a1628&title_color=3ddbc4&icon_color=3ddbc4&text_color=c9d6e8&hide_border=true">
-  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohnishM21&layout=compact&langs_count=6&hide=jupyter%20notebook,cmake,html,css,cython,c,c%2B%2B,javascript&bg_color=0a1628&title_color=3ddbc4&icon_color=3ddbc4&text_color=c9d6e8&hide_border=true">
-</p>
-<p align="center">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=MohnishM21&background=0a1628&ring=3ddbc4&fire=3ddbc4&currStreakLabel=3ddbc4&sideLabels=c9d6e8&currStreakNum=c9d6e8&sideNums=c9d6e8&dates=6f87a3&stroke=1d3550&hide_border=true">
+  <img alt="Languages across my public repos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohnishM21&layout=compact&langs_count=6&hide=jupyter%20notebook,cmake,html,css,cython,c,javascript&bg_color=0a1628&title_color=3ddbc4&icon_color=3ddbc4&text_color=c9d6e8&hide_border=true&card_width=420&custom_title=Languages%20across%20my%20public%20repos">
 </p>
 
 <sub>More about me, including research, trips and photography: <a href="https://mohnish-murugan.vercel.app">mohnish-murugan.vercel.app</a></sub>
