@@ -12,6 +12,9 @@ I study aerospace engineering at IIT Madras and work on robots and things that f
 
 Most of my projects follow the same pattern. I write the method from scratch, run it against the standard alternatives under identical conditions, and report what actually happened, including where my approach loses.
 
+**Now:** forecasting ship motion from stereo-reconstructed sea surfaces, for landing drones on moving decks<br>
+**Learning:** sequence models and physics-informed ML for short-horizon forecasting
+
 ## Featured work
 
 <table>
@@ -83,21 +86,26 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
 | [sookshma-gnc-ros2](https://github.com/MohnishM21/sookshma-gnc-ros2) | Team project: a ROS 2 GNC stack for a 1 m model boat, with an EKF fusing IMU and UWB with the vessel model, integral LOS guidance and a PD rudder autopilot |
 | [asteroid-landing-guidance-smc](https://github.com/MohnishM21/asteroid-landing-guidance-smc) | MATLAB sliding-mode guidance for soft landing on asteroids, extended with thrust limits into a fuel-aware law |
 | [hippoir](https://github.com/MohnishM21/hippoir) | A retrieval benchmark for finding personal stories by meaning, built from Hippocorpus, with six baselines and a pre-registered protocol |
-| [RL-Missile-Guidance](https://github.com/MohnishM21/RL-Missile-Guidance) | PPO agent in a custom 2D pursuit-evasion environment with nonlinear flight dynamics |
+| [RL-Missile-Guidance](https://github.com/MohnishM21/RL-Missile-Guidance) | PPO agents that learn to dodge an interceptor and reach a target in a custom flight-dynamics environment, flat and hierarchical (H-PPO) |
 | [Mohnish in Orbit](https://mohnish-murugan.vercel.app) | My portfolio as a 3D orbit you fly through by drone or jet, where each stop holds my work, research, trips or photography |
 
 ## Toolbox
 
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4">
-  <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4">
-  <img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4">
-  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4">
-  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4">
-  <img alt="Unity" src="https://img.shields.io/badge/Unity-0a1628?style=flat-square&logo=unity&logoColor=3ddbc4">
-  <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-0a1628?style=flat-square&logo=openaigym&logoColor=3ddbc4">
+<table>
+  <tr><td><b>Languages</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4"> <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4"></td></tr>
+  <tr><td><b>ML and RL</b></td><td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Stable-Baselines3" src="https://img.shields.io/badge/Stable--Baselines3-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-0a1628?style=flat-square&logo=openaigym&logoColor=3ddbc4"> <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-0a1628?style=flat-square&logo=ultralytics&logoColor=3ddbc4"></td></tr>
+  <tr><td><b>Robotics and estimation</b></td><td><img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4"></td></tr>
+  <tr><td><b>Tools</b></td><td><img alt="Linux" src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=3ddbc4"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0a1628?style=flat-square&logo=docker&logoColor=3ddbc4"> <img alt="Git" src="https://img.shields.io/badge/Git-0a1628?style=flat-square&logo=git&logoColor=3ddbc4"> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0a1628?style=flat-square&logo=latex&logoColor=3ddbc4"></td></tr>
+</table>
+
+## GitHub stats
+
+<p align="center">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MohnishM21&show_icons=true&hide_rank=true&card_width=320&bg_color=0a1628&title_color=3ddbc4&icon_color=3ddbc4&text_color=c9d6e8&hide_border=true">
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohnishM21&layout=compact&langs_count=6&hide=jupyter%20notebook,cmake,html,css,cython,c,c%2B%2B,javascript&bg_color=0a1628&title_color=3ddbc4&icon_color=3ddbc4&text_color=c9d6e8&hide_border=true">
+</p>
+<p align="center">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=MohnishM21&background=0a1628&ring=3ddbc4&fire=3ddbc4&currStreakLabel=3ddbc4&sideLabels=c9d6e8&currStreakNum=c9d6e8&sideNums=c9d6e8&dates=6f87a3&stroke=1d3550&hide_border=true">
 </p>
 
 <sub>More about me, including research, trips and photography: <a href="https://mohnish-murugan.vercel.app">mohnish-murugan.vercel.app</a></sub>
