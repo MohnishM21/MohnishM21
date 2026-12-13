@@ -84,6 +84,19 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
       <br><br><code>YOLOv8</code> <code>PyTorch</code> <code>EOT</code>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/MohnishM21/spacecraft-attitude-gnc">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/spacecraft-attitude-gnc/raw/main/figures/budget_dark.png">
+          <img src="https://github.com/MohnishM21/spacecraft-attitude-gnc/raw/main/figures/budget_light.png" alt="Pointing budget: Monte Carlo against the linear covariance model for each error source, and filter knowledge per axis" width="100%">
+        </picture>
+      </a>
+      <h3><a href="https://github.com/MohnishM21/spacecraft-attitude-gnc">Spacecraft attitude GNC</a></h3>
+      Attitude determination and control for a 12U satellite in a 500&nbsp;km sun-synchronous orbit: MEKF and USQUE filters, eigenaxis slews on four reaction wheels, B-dot detumbling and magnetic momentum dumping. Every analytic design tool is checked against Monte Carlo. The linear covariance model predicts pointing to within 1% (18.43″ against 18.46″), and 98% of that error turns out to be gyro noise, not filter knowledge.
+      <br><br><code>Python</code> <code>MEKF</code> <code>UKF</code> <code>Monte Carlo</code>
+    </td>
+  </tr>
 </table>
 
 ## Current research
