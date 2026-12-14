@@ -86,6 +86,16 @@ Most of my projects follow the same pattern. I write the method from scratch, ru
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://github.com/MohnishM21/tiny-vla">
+        <img src="https://github.com/MohnishM21/tiny-vla/raw/main/figures/rollouts.gif" alt="The trained policy completing four test instructions: pick up an unseen object, put it in a tray, place a cylinder next to a bar, and stack a bar in an unseen corner of the table" width="100%">
+      </a>
+      <h3><a href="https://github.com/MohnishM21/tiny-vla">TinyVLA: a vision-language-action policy from scratch</a></h3>
+      A 6.4M-parameter transformer that reads an instruction, looks through two cameras and moves a robot arm, trained with no pretrained weights on 6,000 scripted demonstrations in a MuJoCo tabletop. It completes 93–98% of test episodes on every split, including unseen objects, new wording and a corner of the table it never saw. Two fixes got it there: a pointing head that grounds which object the instruction names, and sampling discrete action tokens, which takes the same network from 58% to 96%.
+      <br><br><code>PyTorch</code> <code>MuJoCo</code> <code>transformers</code> <code>imitation learning</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <a href="https://github.com/MohnishM21/spacecraft-attitude-gnc">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MohnishM21/spacecraft-attitude-gnc/raw/main/figures/budget_dark.png">
@@ -116,6 +126,7 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
 
 | Project | What it is |
 |---|---|
+| [pursuit-evasion-drone-sim](https://github.com/MohnishM21/pursuit-evasion-drone-sim) | Slower drones chasing one faster drone: a proven escape condition held in all 24,576 simulated games, then PPO self-play, where the learned evader escapes 92–99.5% of starts the theory calls caught, by turning |
 | [ros2-planar-arm-control](https://github.com/MohnishM21/ros2-planar-arm-control) | ROS 2 Jazzy controller for a 3-DoF arm: quintic trajectories, position/velocity/effort modes, a pick-and-place action and a PyQt telemetry GUI |
 | [sookshma-gnc-ros2](https://github.com/MohnishM21/sookshma-gnc-ros2) | Team project: a ROS 2 GNC stack for a 1 m model boat, with an EKF fusing IMU and UWB with the vessel model, integral LOS guidance and a PD rudder autopilot |
 | [asteroid-landing-guidance-smc](https://github.com/MohnishM21/asteroid-landing-guidance-smc) | MATLAB sliding-mode guidance for soft landing on asteroids, extended with thrust limits into a fuel-aware law |
@@ -128,7 +139,7 @@ A drone landing on a ship needs a calm window in the deck's heave, roll and pitc
 <table>
   <tr><td><b>Languages</b></td><td><img alt="Python" src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=3ddbc4"> <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-0a1628?style=flat-square&logo=mathworks&logoColor=3ddbc4"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0a1628?style=flat-square&logo=cplusplus&logoColor=3ddbc4"></td></tr>
   <tr><td><b>ML and RL</b></td><td><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Stable-Baselines3" src="https://img.shields.io/badge/Stable--Baselines3-0a1628?style=flat-square&logo=pytorch&logoColor=3ddbc4"> <img alt="Gymnasium" src="https://img.shields.io/badge/Gymnasium-0a1628?style=flat-square&logo=openaigym&logoColor=3ddbc4"> <img alt="YOLOv8" src="https://img.shields.io/badge/YOLOv8-0a1628?style=flat-square&logo=ultralytics&logoColor=3ddbc4"></td></tr>
-  <tr><td><b>Robotics and estimation</b></td><td><img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4"></td></tr>
+  <tr><td><b>Robotics and estimation</b></td><td><img alt="ROS 2" src="https://img.shields.io/badge/ROS%202-0a1628?style=flat-square&logo=ros&logoColor=3ddbc4"> <img alt="MuJoCo" src="https://img.shields.io/badge/MuJoCo-0a1628?style=flat-square&logoColor=3ddbc4"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=3ddbc4"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-0a1628?style=flat-square&logo=scipy&logoColor=3ddbc4"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0a1628?style=flat-square&logo=opencv&logoColor=3ddbc4"></td></tr>
   <tr><td><b>Tools</b></td><td><img alt="Linux" src="https://img.shields.io/badge/Linux-0a1628?style=flat-square&logo=linux&logoColor=3ddbc4"> <img alt="Docker" src="https://img.shields.io/badge/Docker-0a1628?style=flat-square&logo=docker&logoColor=3ddbc4"> <img alt="Git" src="https://img.shields.io/badge/Git-0a1628?style=flat-square&logo=git&logoColor=3ddbc4"> <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-0a1628?style=flat-square&logo=latex&logoColor=3ddbc4"></td></tr>
 </table>
 
